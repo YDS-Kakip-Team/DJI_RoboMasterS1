@@ -43,7 +43,7 @@ $ sudo apt install -y build-essential
 ### 2\-2\. Download source
 
 ```
-wget https://raw.githubusercontent.com/YDS-Kakip-Team/RobomasterS1/main/kakipRoboSrc.tar.gz
+wget https://raw.githubusercontent.com/YDS-Kakip-Team/DJI_RobomasterS1/main/kakipRoboSrc.tar.gz
 tar xf kakipRoboSrc.tar.gz
 ```
 
